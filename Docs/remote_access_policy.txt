@@ -1,0 +1,12 @@
+REMOTE ACCESS POLICY v3.0
+
+Approved remote access methods:
+- Corporate VPN using Cisco AnyConnect only
+- MFA required for all remote sessions
+- Personal devices must have MDM agent installed before VPN access
+- Split tunneling is disabled - all traffic routes through corporate network
+- Remote sessions timeout after 4 hours of inactivity
+- USB access is disabled on virtual desktop sessions
+- File transfers must use approved SharePoint or OneDrive only
+- RDP direct to production servers is prohibited without change ticket
+- Remote access logs are retained for 90 days and reviewed monthly

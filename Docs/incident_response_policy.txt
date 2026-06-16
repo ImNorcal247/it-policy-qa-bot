@@ -1,0 +1,15 @@
+INCIDENT RESPONSE POLICY v1.4
+
+Severity Levels:
+- SEV1 Critical: Full business outage, revenue impact, security breach
+  Response time: 15 minutes. Bridge call required. VP notification mandatory.
+- SEV2 High: Major function degraded, 10+ users affected
+  Response time: 1 hour. Team lead notification required.
+- SEV3 Medium: Single user or non-critical system affected
+  Response time: 4 hours. Standard ticket workflow.
+- SEV4 Low: Cosmetic issue, workaround available
+  Response time: Next business day.
+
+All SEV1 incidents require a post-incident review within 48 hours.
+Security incidents must be reported to the CISO within 1 hour of detection.
+All incident data must be retained for 12 months minimum.
